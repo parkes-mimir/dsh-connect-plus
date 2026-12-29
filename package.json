@@ -43,9 +43,11 @@
     "scripts",
     "cordis.patch.yml",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSE-MIT",
+    "LICENSE-MITNC"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
