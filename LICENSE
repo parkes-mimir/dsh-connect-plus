@@ -1,22 +1,20 @@
-MIT License
+MULTI-LICENSE NOTICE
+SPDX-License-Identifier: MIT AND LicenseRef-MITNC-1.0
 
-Copyright (c) 2026 chengshenyangtai (upstream) + Little Code Sauce (patches)
+This repository contains code from multiple authors and is distributed under
+component-level multiple licenses:
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Upstream Code — MIT License
+   Portions originally authored by chengshenyangtai (upstream) remain
+   licensed solely under the MIT License. See LICENSE-MIT for the full text.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Patches, Modifications, and Additions — MITNC-1.0 (MIT + NO CLAUDE)
+   Original patches, modifications, bug fixes, and additions authored by
+   parkes-mimir / Little Code Sauce are licensed under the MIT + NO CLAUDE
+   License (MITNC-1.0, SPDX: LicenseRef-MITNC-1.0). See LICENSE-MITNC for
+   the full text.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
+Nothing in LICENSE-MITNC restricts or alters rights granted by the upstream
+author under the MIT License for unmodified upstream portions. Using or
+redistributing the combined work requires complying with both licenses as
+applicable to each portion.
